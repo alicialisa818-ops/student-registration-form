@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIVERSITY REGISTRATION FORM</title>   
+<h1> KABARAK UNIVERSITY REGISTRATION FORM</h1>
+<P>PLEASE FILL IN THE FORM BELOW TO REGISTER</P>
+</head>
+<body>
+    <h1>PERSONAL INFORMATION</h1>
+
+<form action= "#" method="post">
+    first name: <input type="text" name="firstname"/>
+    last name: <input type="text" name="lastname"/>
+    email: <input type="email" name="email"/>
+    phone number: <input type="tel" name="phone number"/>
+  <p> parent/guardian's name: <input type="text" name=" parent/guardian's name"/></p>
+ <p> parent/guardian's phone number: <input type="tel" name="parent/guardian's phone number"/></p>
+    date of birth: <input type="date" name="date of birth"/>
+     address: <input type="text" name="address"/>
+
+<h2>SELECT YOUR GENDER</h2>
+    <input type="radio" id="Male" name="gender" value="Male"/>
+    <label for="Male">MALE</label><br>
+    <input type="radio" id="Female" name="gender" value="Female"/>
+    <label for="Female">FEMALE</label><br>
+    <input type="radio" id="Other" name="gender"value="Other"/>
+    <label for="Other">OTHER</label><br>
+
+    <h3>SELECT YOUR COURSE</h3>
+    <select name="course" id="course">
+        <option value="">--Select Course--</option>
+        <option value="COMPUTER SCIENCE">COMPUTER SCIENCE</option>
+        <option value="INFORMATION TECHNOLOGY">INFORMATION TECHNOLOGY</option>
+        <option value="LAW">LAW</option>
+        <option value="HUMAN NUTRITION AND DIATETICS">HUMAN NUTRITION AND DIATETICS</option>
+        <option value="ECONOMICS SPECIALIZATION">ECONOMICS SPECIALIZATION</option>
+        <option value="MUSIC AND MEDIA">MUSIC AND MEDIA</option>
+        <option value="ARTS AND SCIENCE">ARTS AND SCIENCE</option>
+        <option value="NURSING">NURING</option>
+        <option value=" CHAPLAINCYTHEOLOGY">CHAPLAINCY THEOLOGY</option>
+        <option value="ACTUARIAL SCIENCE">ACTUARIAL SCIENCE</option>
+    </select>
+
+    <h3>Select your Country</h3>
+    <select name="country">
+        <option value="">--Select Country--</option>
+        <option value="Kenya">Kenya</option>
+        <option value="France">France</option>
+        <option value="Spain">Spain</option>
+        <option value="Rwanda">Rwanda</option>
+        <option value="Portugal">Portugal</option>
+        <option value="Uganda">Uganda</option>
+        <option value="Tanzania">Tanzania</option>
+        <option value="Ethiopia">Ethiopia</option>
+        <option value="Somalia">Somalia</option>
+
+    </select>
+
+    <h4><b>Select language spoken</b></h4>
+    <select name="language" multiple>
+        <option value="English">English</option>
+        <option value="Swahili">Swahili</option>
+        <option value="French">French</option>
+        <option value="Spanish">Spanish</option>
+        <option value="German">German</option>
+        <option value="Chinese">Chinese</option>
+        <option value="Arabic">Arabic</option>
+        <option value="Hindi">Hindi</option>
+        <option value="Turkish">Turkish</option>
+    </select>
+
+    <h3>Select Co-curricular Activities</h3>
+    <input type="checkbox" id="Sports" name="activities" value="Sports"/>
+    <label for="Sports" >Sports</label><br>
+    <input type="checkbox" id="Music" name="activities" value="Music"/>
+    <label for="Music" >Music</label><br>
+    <input type="checkbox" id="Theater" name="activities" value="Theater"/>
+    <label for="Theater" >Theater</label><br>
+    <input type="checkbox" id="Debate" name="activities" value="Debate"/>
+    <label for="Debate" >Debate</label><br>
+    <input type="checkbox" id="Leadership" name="activities" value="Leadership"/>
+    <label for="Leadership" >Leadership</label><br>
+
+    <h4><b>Text area</b></h4>
+    <textarea name="comments" rows="7" cols="50" placeholder="Enter your comments here..."></textarea><br>
+
+    <label >
+        <input type="checkbox" name="terms" value="agree"/>
+        I confirm that the information provided is correct.
+</label>
+
+<br>
+<p>Student's signature: <input type="text" name="signature"/><br></p>
+<p>Date: <input type="date" name="date"/><br></p>
+
+</form>
+</body>
+</html>
